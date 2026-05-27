@@ -1,19 +1,21 @@
-# Car Price Prediction
+# 🚗 Car Price Prediction
 
-This project predicts car prices using Machine Learning.
+## Objective
+Predict used car prices using machine learning.
 
-## Tools Used
-- Python
-- Pandas, Numpy
-- Scikit-learn
+## Dataset
+Source: Kaggle  
+Features: Year, Price, Kms Driven, Fuel Type  
 
 ## Model
-- Decision Tree Regressor
-- Accuracy: 0.91
+Decision Tree Regressor  
+R² Score: 0.91  
 
 ## Key Insights
-- Mileage has highest impact on price
-- Engine Size and Year are important factors
+- Mileage reduces price  
+- Newer cars cost more  
 
-## Author
-Akshat Kesharwani
+## How to Run
+git clone <repo-link>  
+pip install -r requirements.txt  
+jupyter notebook
